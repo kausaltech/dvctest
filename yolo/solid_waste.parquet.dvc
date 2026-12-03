@@ -1,6 +1,6 @@
 outs:
-- md5: 0fe94392e72485fd51a03fd13c6a0282
-  size: 3607
+- md5: 99acf317c089d7601f2028eeac1e7a26
+  size: 6257
   hash: md5
   path: solid_waste.parquet
 meta:
@@ -8,8 +8,20 @@ meta:
     en: Solid Waste
   identifier: solid_waste
   metrics:
+  - id: emission_factor
+    label:
+      en: Emission Factor
   - id: emissions
     label:
       en: Emissions
+  - id: fraction
+    label:
+      en: Fraction
+  - id: mass
+    label:
+      en: Mass
   units:
+    emission_factor: t/t
     emissions: t_co2e/a
+    mass: t/a
+    fraction: '%'
