@@ -1,6 +1,6 @@
 outs:
-- md5: 45ac9f0fbc936bb684d5961d083f1f83
-  size: 13162
+- md5: f1e785152ff60141892b67d5ef8868f5
+  size: 13159
   hash: md5
   path: adjusted_bau.parquet
 meta:
@@ -21,7 +21,7 @@ meta:
     label:
       en: Fuel Consumption
   units:
-    emission_factor_electricity: lbs/MWh
-    emission_factor_transportation: t_co2e/mile
-    energy: kWh/a
     fuel_consumption: therms/a
+    emission_factor_electricity: lbs/MWh
+    energy: kWh/a
+    emission_factor_transportation: t_co2e/mile
