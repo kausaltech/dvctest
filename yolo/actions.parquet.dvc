@@ -1,6 +1,6 @@
 outs:
-- md5: 4cc7769776859b9bb6c72ffadd504e0f
-  size: 8886
+- md5: 4a385050841b34d5a05289950b4e2c3b
+  size: 8880
   hash: md5
   path: actions.parquet
 meta:
@@ -24,8 +24,8 @@ meta:
     label:
       en: Fraction
   units:
+    factor_natural_gas: therms/ft**2/a
     fraction: '%'
     factor_electricity: kWh/ft**2/a
-    factor_natural_gas: therms/ft**2/a
     emissions: t_co2e/a
     factor: kWh/kWh
