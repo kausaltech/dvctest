@@ -1,0 +1,33 @@
+outs:
+- md5: 3bd92596523235dee77bfab7d78250e4
+  size: 8136
+  hash: md5
+  path: reported_emissions.parquet
+meta:
+  name:
+    en: Reported emissions
+  identifier: cork/gpc/reported_emissions
+  metrics:
+  - id: emissions
+    column_id: emissions
+    quantity: emissions
+    unit: kt_co2e/a
+    label:
+      en: Emissions
+  sources:
+  - name: KPMG_Public Services_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-26 00:00:00; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - gpc_subsector
+  - scope
+  - energy_carrier
+  - ghg
+  - Year
+  updated_at: '1796830864'
+  units:
+    emissions: kt_co2e/a
