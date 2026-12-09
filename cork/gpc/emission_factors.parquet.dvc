@@ -1,0 +1,40 @@
+outs:
+- md5: 3f771799efa5b54789abad52a87ed026
+  size: 7773
+  hash: md5
+  path: emission_factors.parquet
+meta:
+  name:
+    en: Emission factors
+  identifier: cork/gpc/emission_factors
+  metrics:
+  - id: emission_factor
+    column_id: emission_factor
+    quantity: emission_factor
+    unit: g_co2e/kWh
+    label:
+      en: Emission factor
+  sources:
+  - name: Conversion factors
+    authority: SEAI; info@seai.ie; +353 1 808 2100
+    url: 
+      https://www.seai.ie/data-and-insights/seai-statistics/conversion-factors
+    description: 'Attachment: Conversion Factors | SEAI Statistics | SEAI; Format:
+      URL; Licensing: Publicly available; Geographic Coverage: National; Update Frequency:
+      Static; Date Last Updated: 2026-05-12 00:00:00; Updated by: Arup'
+    edition:
+    target: data_point
+  - name: KPMG_Cork City Council_Residential_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-12 00:00:00; Updated by: Arup'
+    edition:
+    target: data_point
+  index_columns:
+  - energy_carrier
+  - ghg
+  - Year
+  updated_at: '1796830854'
+  units:
+    emission_factor: g_co2e/kWh
