@@ -1,6 +1,6 @@
 outs:
-- md5: 3f771799efa5b54789abad52a87ed026
-  size: 7773
+- md5: 9ee7b066188e46a7e7663b7d86880944
+  size: 8027
   hash: md5
   path: emission_factors.parquet
 meta:
@@ -35,6 +35,6 @@ meta:
   - energy_carrier
   - ghg
   - Year
-  updated_at: '1796830854'
+  updated_at: '1796834837'
   units:
     emission_factor: g_co2e/kWh
