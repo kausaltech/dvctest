@@ -1,0 +1,45 @@
+outs:
+- md5: 9784c9cf7ee2f39b3b8889053a996a8e
+  size: 8506
+  hash: md5
+  path: stationary_energy_use.parquet
+meta:
+  name:
+    en: Stationary energy use
+  identifier: cork/gpc/stationary_energy_use
+  metrics:
+  - id: energy_use
+    column_id: energy_use
+    quantity: energy
+    unit: MWh/a
+    label:
+      en: Energy use
+  sources:
+  - name: KPMG_Cork City Council_Residential_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-12 00:00:00; Updated by: Arup'
+    edition:
+    target: data_point
+  - name: KPMG_CorkCity_Commercial Services and Industrial_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-12 00:00:00; Updated by: Arup'
+    edition:
+    target: data_point
+  - name: KPMG_Public Services_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-26 00:00:00; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - gpc_subsector
+  - energy_carrier
+  - Year
+  updated_at: '1796830841'
+  units:
+    energy_use: MWh/a
