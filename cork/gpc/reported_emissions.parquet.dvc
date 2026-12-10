@@ -1,5 +1,5 @@
 outs:
-- md5: 27304b5dd37fea3b24bef1d36320294d
+- md5: 901f3e9d3013ef642cbd22dfe9f8cd98
   size: 8833
   hash: md5
   path: reported_emissions.parquet
@@ -28,6 +28,6 @@ meta:
   - energy_carrier
   - ghg
   - Year
-  updated_at: '1796834846'
+  updated_at: '1796877417'
   units:
     emissions: kt_co2e/a
