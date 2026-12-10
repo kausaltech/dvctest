@@ -1,0 +1,45 @@
+outs:
+- md5: d730d90b13bd595bf2abab5a50da7346
+  size: 9821
+  hash: md5
+  path: on_road_transport.parquet
+meta:
+  name:
+    en: On-road transport
+  identifier: cork/gpc/on_road_transport
+  metrics:
+  - id: emission_factor
+    column_id: emission_factor
+    quantity: emission_factor
+    unit: g_co2e/vehicle_km
+    label:
+      en: Emission factor
+  - id: vehicle_kilometres
+    column_id: vehicle_kilometres
+    quantity: mileage
+    unit: Mvehicle_km/a
+    label:
+      en: Vehicle kilometres
+  - id: vehicle_class_share
+    column_id: vehicle_class_share
+    quantity: fraction
+    unit: ''
+    label:
+      en: Vehicle class share
+  sources:
+  - name: KPMG_Cork City Council_On-road Transport_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-12-09 00:00:00; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - transport_mode
+  - ghg
+  - Year
+  updated_at: '1796877430'
+  units:
+    vehicle_kilometres: Mvkm/a
+    emission_factor: g_co2e/vkm
+    vehicle_class_share: dimensionless
