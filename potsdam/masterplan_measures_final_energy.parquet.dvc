@@ -1,0 +1,73 @@
+outs:
+- md5: 5612e07a4792be26b4199a531ad4cf24
+  size: 17840
+  hash: md5
+  path: masterplan_measures_final_energy.parquet
+meta:
+  name:
+    de: 'Masterplan measures: final energy'
+  identifier: potsdam/masterplan_measures_final_energy
+  metrics:
+  - id: re_expansion_masterplan_2045
+    column_id: re_expansion_masterplan_2045
+    quantity: fraction
+    unit: ''
+    label:
+      de: re_expansion_masterplan_2045
+  - id: district_heating_reduction_renovation
+    column_id: district_heating_reduction_renovation
+    quantity: fraction
+    unit: ''
+    label:
+      de: district_heating_reduction_renovation
+  - id: electricity_consumption_reduction
+    column_id: electricity_consumption_reduction
+    quantity: fraction
+    unit: ''
+    label:
+      de: electricity_consumption_reduction
+  - id: renewable_heat_mix
+    column_id: renewable_heat_mix
+    quantity: fraction
+    unit: ''
+    label:
+      de: renewable_heat_mix
+  - id: decentralized_heat_reduction_renovation
+    column_id: decentralized_heat_reduction_renovation
+    quantity: fraction
+    unit: ''
+    label:
+      de: decentralized_heat_reduction_renovation
+  - id: re_expansion_masterplan_kwp
+    column_id: re_expansion_masterplan_kwp
+    quantity: fraction
+    unit: ''
+    label:
+      de: re_expansion_masterplan_kwp
+  sources:
+  - name: Zielwerte Masterplan V3.4
+    authority: Landeshauptstadt Potsdam -- Klimaschutz (Masterplan 100 % 
+      Klimaschutz)
+    url:
+    description: "The city's target-value workbook for the Masterplan, latest of five
+      editions in the Drive folder (V1.1 Feb 2024 to V3.4 Sep 2025). Sheets: potsdam,
+      Kerndaten, action add, old1, old2. Sheet potsdam (energy and emissions by carrier,
+      historical and trend/masterplan) is what the staging workbook copies; scripts/extract_potsdam.py
+      checks the staging sheet against it cell by cell.; Attachment: Zielwerte Masterplan
+      V3.4.xlsx; Format: .xlsx; Licensing: Provided by the city; not public; Geographic
+      Coverage: Potsdam (AGS 12054000); Update Frequency: Irregular; Date Last Updated:
+      2025-09-02; Updated by: Landeshauptstadt Potsdam"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - sector
+  - energy_carrier
+  updated_at: '1796903153'
+  units:
+    decentralized_heat_reduction_renovation: dimensionless
+    re_expansion_masterplan_2045: dimensionless
+    district_heating_reduction_renovation: dimensionless
+    renewable_heat_mix: dimensionless
+    electricity_consumption_reduction: dimensionless
+    re_expansion_masterplan_kwp: dimensionless
