@@ -1,6 +1,6 @@
 outs:
-- md5: d730d90b13bd595bf2abab5a50da7346
-  size: 9821
+- md5: 2899507615441c578ef17714ffa1848e
+  size: 9803
   hash: md5
   path: on_road_transport.parquet
 meta:
@@ -8,18 +8,18 @@ meta:
     en: On-road transport
   identifier: cork/gpc/on_road_transport
   metrics:
-  - id: emission_factor
-    column_id: emission_factor
-    quantity: emission_factor
-    unit: g_co2e/vehicle_km
-    label:
-      en: Emission factor
   - id: vehicle_kilometres
     column_id: vehicle_kilometres
     quantity: mileage
     unit: Mvehicle_km/a
     label:
       en: Vehicle kilometres
+  - id: emission_factor
+    column_id: emission_factor
+    quantity: emission_factor
+    unit: g_co2e/vehicle_km
+    label:
+      en: Emission factor
   - id: vehicle_class_share
     column_id: vehicle_class_share
     quantity: fraction
@@ -35,10 +35,10 @@ meta:
     edition:
     target: data_point
   index_columns:
-  - transport_mode
+  - vehicle_type
   - ghg
   - Year
-  updated_at: '1796877430'
+  updated_at: '1796880144'
   units:
     vehicle_kilometres: Mvkm/a
     emission_factor: g_co2e/vkm
