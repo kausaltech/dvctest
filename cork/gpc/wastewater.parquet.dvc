@@ -1,0 +1,38 @@
+outs:
+- md5: 82d656fc7b7a40bf6d6030ee2e2879c1
+  size: 7617
+  hash: md5
+  path: wastewater.parquet
+meta:
+  name:
+    en: Wastewater
+  identifier: cork/gpc/wastewater
+  metrics:
+  - id: population
+    column_id: population
+    quantity: population
+    unit: cap
+    label:
+      en: Population
+  - id: emission_factor
+    column_id: emission_factor
+    quantity: emission_factor
+    unit: kg_co2e/cap/a
+    label:
+      en: Emission factor
+  sources:
+  - name: KPMG_Cork City Council_Waste_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-26 00:00:00; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - scope
+  - ghg
+  - Year
+  updated_at: '1796880169'
+  units:
+    population: cap
+    emission_factor: kg_co2e/cap/a
