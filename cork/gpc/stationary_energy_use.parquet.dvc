@@ -1,5 +1,5 @@
 outs:
-- md5: efc868f0ac6d865d26a5c3a15b867547
+- md5: fcf9e36afa894a54cae808e9d252e4f1
   size: 8506
   hash: md5
   path: stationary_energy_use.parquet
@@ -40,6 +40,6 @@ meta:
   - gpc_subsector
   - energy_carrier
   - Year
-  updated_at: '1796834827'
+  updated_at: '1796877392'
   units:
     energy_use: MWh/a
