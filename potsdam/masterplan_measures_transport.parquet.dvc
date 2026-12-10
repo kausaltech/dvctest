@@ -1,0 +1,52 @@
+outs:
+- md5: 192a2204a2ad7c5bb11c367e3b2be8c0
+  size: 12018
+  hash: md5
+  path: masterplan_measures_transport.parquet
+meta:
+  name:
+    de: 'Masterplan measures: transport'
+  identifier: potsdam/masterplan_measures_transport
+  metrics:
+  - id: electric_replacement
+    column_id: electric_replacement
+    quantity: fraction
+    unit: ''
+    label:
+      de: electric_replacement
+  - id: fossil_fuel_replacement
+    column_id: fossil_fuel_replacement
+    quantity: fraction
+    unit: ''
+    label:
+      de: fossil_fuel_replacement
+  - id: local_transport_energy_reduction
+    column_id: local_transport_energy_reduction
+    quantity: fraction
+    unit: ''
+    label:
+      de: local_transport_energy_reduction
+  sources:
+  - name: Zielwerte Masterplan V3.4
+    authority: Landeshauptstadt Potsdam -- Klimaschutz (Masterplan 100 % 
+      Klimaschutz)
+    url:
+    description: "The city's target-value workbook for the Masterplan, latest of five
+      editions in the Drive folder (V1.1 Feb 2024 to V3.4 Sep 2025). Sheets: potsdam,
+      Kerndaten, action add, old1, old2. Sheet potsdam (energy and emissions by carrier,
+      historical and trend/masterplan) is what the staging workbook copies; scripts/extract_potsdam.py
+      checks the staging sheet against it cell by cell.; Attachment: Zielwerte Masterplan
+      V3.4.xlsx; Format: .xlsx; Licensing: Provided by the city; not public; Geographic
+      Coverage: Potsdam (AGS 12054000); Update Frequency: Irregular; Date Last Updated:
+      2025-09-02; Updated by: Landeshauptstadt Potsdam"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - vehicle_type
+  - energy_carrier
+  updated_at: '1796903185'
+  units:
+    fossil_fuel_replacement: dimensionless
+    electric_replacement: dimensionless
+    local_transport_energy_reduction: dimensionless
