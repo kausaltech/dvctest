@@ -1,0 +1,51 @@
+outs:
+- md5: f511f907971cdf5a579040d87181a51e
+  size: 10601
+  hash: md5
+  path: masterplan_measures_district_heating.parquet
+meta:
+  name:
+    de: 'Masterplan measures: district heating'
+  identifier: potsdam/masterplan_measures_district_heating
+  metrics:
+  - id: district_heating_until_2030
+    column_id: district_heating_until_2030
+    quantity: fraction
+    unit: ''
+    label:
+      de: district_heating_until_2030
+  - id: district_heating_2040_2045
+    column_id: district_heating_2040_2045
+    quantity: fraction
+    unit: ''
+    label:
+      de: district_heating_2040_2045
+  - id: district_heating_2030_2040
+    column_id: district_heating_2030_2040
+    quantity: fraction
+    unit: ''
+    label:
+      de: district_heating_2030_2040
+  sources:
+  - name: Zielwerte Masterplan V3.4
+    authority: Landeshauptstadt Potsdam -- Klimaschutz (Masterplan 100 % 
+      Klimaschutz)
+    url:
+    description: "The city's target-value workbook for the Masterplan, latest of five
+      editions in the Drive folder (V1.1 Feb 2024 to V3.4 Sep 2025). Sheets: potsdam,
+      Kerndaten, action add, old1, old2. Sheet potsdam (energy and emissions by carrier,
+      historical and trend/masterplan) is what the staging workbook copies; scripts/extract_potsdam.py
+      checks the staging sheet against it cell by cell.; Attachment: Zielwerte Masterplan
+      V3.4.xlsx; Format: .xlsx; Licensing: Provided by the city; not public; Geographic
+      Coverage: Potsdam (AGS 12054000); Update Frequency: Irregular; Date Last Updated:
+      2025-09-02; Updated by: Landeshauptstadt Potsdam"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - district_heating_network
+  updated_at: '1796903086'
+  units:
+    district_heating_2040_2045: dimensionless
+    district_heating_until_2030: dimensionless
+    district_heating_2030_2040: dimensionless
