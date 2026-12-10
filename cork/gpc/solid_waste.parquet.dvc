@@ -1,0 +1,46 @@
+outs:
+- md5: 8a307f868656cf0276269bb17b1ab3e6
+  size: 10328
+  hash: md5
+  path: solid_waste.parquet
+meta:
+  name:
+    en: Solid waste
+  identifier: cork/gpc/solid_waste
+  metrics:
+  - id: waste_generated
+    column_id: waste_generated
+    quantity: mass
+    unit: t/a
+    label:
+      en: Waste generated
+  - id: emission_factor
+    column_id: emission_factor
+    quantity: emission_factor
+    unit: kg_co2e/t
+    label:
+      en: Emission factor
+  - id: landfill_emissions
+    column_id: landfill_emissions
+    quantity: emissions
+    unit: kt_co2e/a
+    label:
+      en: Landfill emissions
+  sources:
+  - name: KPMG_Cork City Council_Waste_vF
+    authority: Cork City Council
+    url:
+    description: 'Format: .xlsx; Licensing: Restricted; Geographic Coverage: Cork
+      City; Date Last Updated: 2026-05-26 00:00:00; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - gpc_subsector
+  - scope
+  - ghg
+  - Year
+  updated_at: '1796880156'
+  units:
+    waste_generated: t/a
+    landfill_emissions: kt_co2e/a
+    emission_factor: kg_co2e/t
