@@ -1,0 +1,45 @@
+outs:
+- md5: a052e396bd4047ac045552ed9fb53746
+  size: 11223
+  hash: md5
+  path: masterplan_trend.parquet
+meta:
+  name:
+    de: Masterplan trend
+  identifier: potsdam/masterplan_trend
+  metrics:
+  - id: energy
+    column_id: energy
+    quantity: energy
+    unit: MWh/a
+    label:
+      de: energy
+  - id: emissions
+    column_id: emissions
+    quantity: emissions
+    unit: t_CO2e/a
+    label:
+      de: emissions
+  sources:
+  - name: Zielwerte Masterplan V3.4
+    authority: Landeshauptstadt Potsdam -- Klimaschutz (Masterplan 100 % 
+      Klimaschutz)
+    url:
+    description: "The city's target-value workbook for the Masterplan, latest of five
+      editions in the Drive folder (V1.1 Feb 2024 to V3.4 Sep 2025). Sheets: potsdam,
+      Kerndaten, action add, old1, old2. Sheet potsdam (energy and emissions by carrier,
+      historical and trend/masterplan) is what the staging workbook copies; scripts/extract_potsdam.py
+      checks the staging sheet against it cell by cell.; Attachment: Zielwerte Masterplan
+      V3.4.xlsx; Format: .xlsx; Licensing: Provided by the city; not public; Geographic
+      Coverage: Potsdam (AGS 12054000); Update Frequency: Irregular; Date Last Updated:
+      2025-09-02; Updated by: Landeshauptstadt Potsdam"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - masterplan_sector
+  - energy_carrier
+  updated_at: '1796893479'
+  units:
+    energy: MWh/a
+    emissions: t_co2e/a
