@@ -1,0 +1,42 @@
+outs:
+- md5: c9263f2681ad951680f514a325520b82
+  size: 8705
+  hash: md5
+  path: fernwaerme_erzeugungsvariante.parquet
+meta:
+  name:
+    de: Fernwaerme Erzeugungsvariante
+  identifier: potsdam/fernwaerme_erzeugungsvariante
+  metrics:
+  - id: default
+    column_id: default
+    quantity: fraction
+    unit: ''
+    label:
+      de: default
+  - id: quality
+    column_id: quality
+    quantity: fraction
+    unit: ''
+    label:
+      de: quality
+  sources:
+  - name: Kommunale Wärmeplanung Potsdam (2026)
+    authority:
+    url:
+    description:
+    edition:
+    target: data_point
+  - name: Teilstudie Klimaneutrale Fernwärme (2017)
+    authority:
+    url:
+    description:
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - energy_carrier
+  updated_at: '1796891201'
+  units:
+    default: dimensionless
+    quality: dimensionless
