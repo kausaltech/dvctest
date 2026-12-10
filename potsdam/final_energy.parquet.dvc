@@ -1,26 +1,45 @@
 outs:
-- md5: 301ebef8ee44493483f7e67fe091d193
-  size: 13360
+- md5: c4c92d489723cd56fc6cdfba3c497923
+  size: 14731
   hash: md5
   path: final_energy.parquet
 meta:
   name:
-    de: Endenergie
-  identifier: endenergie
+    de: Final energy
+  identifier: potsdam/final_energy
   metrics:
-  - id: energy
+  - id: Value
     column_id: Value
     quantity: energy
     unit: MWh/a
     label:
-      de: Energy
+      de: Value
   - id: quality
     column_id: quality
     quantity: fraction
-    unit: dimensionless
+    unit: ''
     label:
-      de: Data quality
-  updated_at: '1773820954'
+      de: quality
+  sources:
+  - name: Klimaschutz-Planer Eingabe export Potsdam
+    authority: Klima-Bündnis Klimaschutz-Planer -- data of Landeshauptstadt 
+      Potsdam
+    url:
+    description: "JSON dump of Potsdam's Klimaschutz-Planer input data and its flattened
+      parquet. The edition in client/KSP Export is dated 2026-02-18; a later dump
+      of 2026-02-28 that was in kausal-paths/data/potsdam is in client-archive/ksp.
+      The two editions differ in content (different hashes); the difference has not
+      been examined. Not read by any script in this setup.; Attachment: ksp-potsdam-eingabe.json;
+      Format: .json; Licensing: Provided to the city; not public; Geographic Coverage:
+      Potsdam (AGS 12054000); Update Frequency: Annual; Date Last Updated: 2026-02-18;
+      Updated by: Landeshauptstadt Potsdam"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - sector
+  - energy_carrier
+  updated_at: '1796891059'
   units:
     Value: MWh/a
     quality: dimensionless
