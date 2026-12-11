@@ -1,0 +1,26 @@
+outs:
+- md5: 22eb9950c54e2e2248a317726010d3fb
+  size: 11697
+  hash: md5
+  path: endenergieverbrauch.parquet
+meta:
+  name:
+    de: Endenergie
+  identifier: endenergie
+  metrics:
+  - id: energy
+    column_id: Value
+    quantity: energy
+    unit: MWh/a
+    label:
+      de: Energy
+  - id: quality
+    column_id: quality
+    quantity: fraction
+    unit: dimensionless
+    label:
+      de: Data quality
+  updated_at: '1773820982'
+  units:
+    Value: MWh/a
+    quality: dimensionless
