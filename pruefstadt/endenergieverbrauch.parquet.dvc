@@ -1,12 +1,13 @@
 outs:
-- md5: 22eb9950c54e2e2248a317726010d3fb
-  size: 11697
+- md5: a271771b1a16dd0a558dcdd03f86a476
+  size: 11844
   hash: md5
   path: endenergieverbrauch.parquet
 meta:
   name:
-    de: Endenergie
-  identifier: endenergie
+    de: Endenergieverbrauch
+    en: Final energy consumption
+  identifier: pruefstadt/endenergieverbrauch
   metrics:
   - id: energy
     column_id: Value
