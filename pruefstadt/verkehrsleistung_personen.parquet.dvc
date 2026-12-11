@@ -1,12 +1,13 @@
 outs:
-- md5: 5966e15b12041d2b70f5bb47b494ffb0
-  size: 5810
+- md5: deabe3f6e2bfbdab6ecc83f84e616611
+  size: 5956
   hash: md5
   path: verkehrsleistung_personen.parquet
 meta:
   name:
-    de: Passenger kilometers
-  identifier: passenger_kilometers
+    de: Verkehrsleistung Personen
+    en: Passenger transport performance
+  identifier: pruefstadt/verkehrsleistung_personen
   metrics:
   - id: passenger_kilometers
     column_id: Value
