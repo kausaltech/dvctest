@@ -1,6 +1,6 @@
 outs:
-- md5: 4d2a6d6a8082bd9e634619a4728bca67
-  size: 9367
+- md5: eb4df6c4f540c88ce45d8fd2dfcf8c66
+  size: 10116
   hash: md5
   path: onroad_transportation.parquet
 meta:
@@ -14,6 +14,9 @@ meta:
   - id: emission_factor_mileage
     label:
       en: Emission Factor (Mileage)
+  - id: energy_factor
+    label:
+      en: Energy Factor
   - id: fraction_biogenic
     label:
       en: Fraction (Biogenic)
@@ -28,8 +31,9 @@ meta:
       en: Mix
   units:
     fuel_factor: miles/gallon
-    fraction_biogenic: '%'
     emission_factor_fuel: kg_co2e/gallon
+    fraction_biogenic: '%'
+    energy_factor: kWh/mile
     emission_factor_mileage: g_co2e/mile
     mileage: miles/a
     mix: '%'
