@@ -1,6 +1,6 @@
 outs:
-- md5: 1a033d812a4d2be145b22c8383569042
-  size: 8612
+- md5: 64b623efc84105a205982285dbdbfa01
+  size: 10132
   hash: md5
   path: actions.parquet
 meta:
@@ -20,8 +20,12 @@ meta:
   - id: energy_natural_gas
     label:
       en: Energy (Natural Gas)
+  - id: mix
+    label:
+      en: Mix
   units:
     energy_electricity: MWh/a
-    emissions: t_co2e/a
+    mix: '%'
     energy_natural_gas: therm/a
     emission_factor: t_co2e/MWh
+    emissions: t_co2e/a
