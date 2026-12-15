@@ -1,0 +1,37 @@
+outs:
+- md5: f0a622c75925bc1682c6263842a2c86a
+  size: 9139
+  hash: md5
+  path: ifeu_emissionsfaktoren_fernwaerme.parquet
+meta:
+  name:
+    de: ifeu Emissionsfaktoren Fernwaerme
+  identifier: schwerin/ifeu_emissionsfaktoren_fernwaerme
+  metrics:
+  - id: Value
+    column_id: Value
+    quantity: emission_factor
+    unit: t_CO2e/MWh
+    label:
+      de: Value
+  sources:
+  - name: ifeu Emissionsfaktoren Erzeugung 2023 (korrigiert)
+    authority: ifeu -- Institut für Energie- und Umweltforschung Heidelberg
+    url:
+    description: 'Korrigierte Emissionsfaktoren-Lieferung von ifeu, Blatt EFA_Erzeugung,
+      Zeilen "Fernwärme - überwiegend ...". Enthält die sieben Erzeugungsvarianten
+      aus BISKO-Tabelle 5 als Emissionsfaktoren je erzeugter Wärmemenge, exergetisch
+      alloziert, in t CO2e/MWh einschließlich Vorketten. Ersetzt die frühere, unkorrigierte
+      Fassung, aus der das Modell die Jahre 1990-2019 bezogen hatte.; Attachment:
+      Emissionsfaktoren_2023_Kausal_korrigiert.xlsx; Format: .xlsx; Licensing: An
+      Kausal geliefert; nicht öffentlich; Geographic Coverage: Deutschland; Update
+      Frequency: Jährlich; Date Last Updated: 2026-01-16; Updated by: ifeu'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - energy_carrier
+  - per_what_energy
+  updated_at: '1797331452'
+  units:
+    Value: t_CO2e/MWh
