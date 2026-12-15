@@ -1,0 +1,69 @@
+outs:
+- md5: 87ccc3f17b2f4cadad918cff1b48985f
+  size: 11564
+  hash: md5
+  path: waermeplan_energietraeger.parquet
+meta:
+  name:
+    de: Waermeplan Energietraeger
+  identifier: schwerin/waermeplan_energietraeger
+  metrics:
+  - id: biogas
+    column_id: biogas
+    quantity: fraction
+    unit: ''
+    label:
+      de: biogas
+  - id: fossil
+    column_id: fossil
+    quantity: fraction
+    unit: ''
+    label:
+      de: fossil
+  - id: erdgas
+    column_id: erdgas
+    quantity: fraction
+    unit: ''
+    label:
+      de: erdgas
+  - id: fernwaerme
+    column_id: fernwaerme
+    quantity: fraction
+    unit: ''
+    label:
+      de: fernwaerme
+  - id: ziel_umstellung
+    column_id: ziel_umstellung
+    quantity: fraction
+    unit: ''
+    label:
+      de: ziel_umstellung
+  - id: waerme
+    column_id: waerme
+    quantity: fraction
+    unit: ''
+    label:
+      de: waerme
+  sources:
+  - name: Kausal Annahme Wärmeplan-Maßnahmen Schwerin
+    authority: Kausal Ltd -- Annahme dieses Modells, keine Angabe der Quelle
+    url:
+    description: 'Kennzeichnet Werte in schwerin_waermeplan_*.csv, die nicht aus dem
+      Wärmeplan oder der Maßnahmenliste der Stadt stammen, sondern hier gesetzt oder
+      aus deren Angaben abgeleitet sind: Kesselnutzungsgrad, Aufteilung der ersetzten
+      Wärme, Zuordnung der Maßnahmen zu Energieträgern und Sektoren. Die Herleitung
+      steht jeweils im Comment der Zelle.; Geographic Coverage: Schwerin; Date Last
+      Updated: 2026-12-15; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - energy_carrier
+  updated_at: '1797341590'
+  units:
+    fossil: dimensionless
+    biogas: dimensionless
+    fernwaerme: dimensionless
+    ziel_umstellung: dimensionless
+    erdgas: dimensionless
+    waerme: dimensionless
