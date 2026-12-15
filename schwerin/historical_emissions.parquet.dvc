@@ -1,26 +1,52 @@
 outs:
-- md5: 18fdfcdeac400494c26f5c1977001c98
-  size: 11078
+- md5: c794be7660f677dcbb0f9b4d40ab8c5f
+  size: 17853
   hash: md5
   path: historical_emissions.parquet
 meta:
   name:
     de: Historical emissions
-  identifier: historical_emissions
+  identifier: schwerin/historical_emissions
   metrics:
-  - id: emissions
+  - id: Value
     column_id: Value
     quantity: emissions
     unit: t_CO2e/a
     label:
-      de: Emissions
+      de: Value
   - id: quality
     column_id: quality
     quantity: fraction
-    unit: dimensionless
+    unit: ''
     label:
-      de: Data quality
-  updated_at: '1772372367'
+      de: quality
+  sources:
+  - name: ksp-schwerin-eingabe
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner export)
+    url:
+    description: 'Migrated from kausal-paths/data/schwerin on 2026-11-13; provenance
+      (sender, date received, licence) not yet recorded.; Attachment: client/ksp-schwerin-eingabe.parquet;
+      Format: .parquet'
+    edition:
+    target: data_point
+  - name: ksp-schwerin-manual-export
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner, result tables)
+    url: https://www.klimaschutz-planer.de
+    description: "The KSP's result tables for 2020-2024 (energy and emissions by carrier
+      and sector per year, stationary and transport totals, municipal facilities,
+      Verkehrsleistung, statistics), copied by hand from the KSP web application into
+      a text file by Kausal on 14 Dec 2026. Not weather-corrected. The KSP holds data
+      for 2018-2024; 2018-2019 were not copied.; Attachment: client/Schwerin_KSP_ManualExport_2020-2024.txt;
+      Format: .txt; Licensing: Kommunale Angabe; nicht öffentlich; Geographic Coverage:
+      Schwerin; Update Frequency: Jährlich; Date Last Updated: 2026-12-14; Updated
+      by: Kausal"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - sector
+  - energy_carrier
+  updated_at: '1797330186'
   units:
-    Value: t_CO2e/a
     quality: dimensionless
+    Value: t_CO2e/a
