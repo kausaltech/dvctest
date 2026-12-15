@@ -1,26 +1,52 @@
 outs:
-- md5: 5966e15b12041d2b70f5bb47b494ffb0
-  size: 5810
+- md5: 2ad4c146c4921b883ba944f50708ca1f
+  size: 10129
   hash: md5
   path: passenger_kilometers.parquet
 meta:
   name:
     de: Passenger kilometers
-  identifier: passenger_kilometers
+  identifier: schwerin/passenger_kilometers
   metrics:
-  - id: passenger_kilometers
+  - id: quality
+    column_id: quality
+    quantity: fraction
+    unit: ''
+    label:
+      de: quality
+  - id: Value
     column_id: Value
     quantity: mileage
     unit: Mpkm/a
     label:
-      de: Passenger kilometers
-  - id: quality
-    column_id: quality
-    quantity: fraction
-    unit: dimensionless
-    label:
-      de: Data quality
-  updated_at: '1772283732'
+      de: Value
+  sources:
+  - name: ksp-schwerin-eingabe
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner export)
+    url:
+    description: 'Migrated from kausal-paths/data/schwerin on 2026-11-13; provenance
+      (sender, date received, licence) not yet recorded.; Attachment: client/ksp-schwerin-eingabe.parquet;
+      Format: .parquet'
+    edition:
+    target: data_point
+  - name: ksp-schwerin-manual-export
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner, result tables)
+    url: https://www.klimaschutz-planer.de
+    description: "The KSP's result tables for 2020-2024 (energy and emissions by carrier
+      and sector per year, stationary and transport totals, municipal facilities,
+      Verkehrsleistung, statistics), copied by hand from the KSP web application into
+      a text file by Kausal on 14 Dec 2026. Not weather-corrected. The KSP holds data
+      for 2018-2024; 2018-2019 were not copied.; Attachment: client/Schwerin_KSP_ManualExport_2020-2024.txt;
+      Format: .txt; Licensing: Kommunale Angabe; nicht öffentlich; Geographic Coverage:
+      Schwerin; Update Frequency: Jährlich; Date Last Updated: 2026-12-14; Updated
+      by: Kausal"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - sector
+  - vehicle_type
+  updated_at: '1797330204'
   units:
     Value: Mpkm/a
     quality: dimensionless
