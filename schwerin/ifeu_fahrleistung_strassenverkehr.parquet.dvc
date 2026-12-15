@@ -1,0 +1,45 @@
+outs:
+- md5: 194f6d01c515cc6e1820b5f2261e631f
+  size: 13105
+  hash: md5
+  path: ifeu_fahrleistung_strassenverkehr.parquet
+meta:
+  name:
+    de: ifeu Fahrleistung Strassenverkehr
+  identifier: schwerin/ifeu_fahrleistung_strassenverkehr
+  metrics:
+  - id: mileage
+    column_id: mileage
+    quantity: mileage
+    unit: Mvehicle_km/a
+    label:
+      de: mileage
+  sources:
+  - name: ifeu Verkehrsdaten 2010-2023 (Stand 12.03.2026)
+    authority: ifeu -- Institut für Energie- und Umweltforschung Heidelberg
+    url:
+    description: 'Gemeindefeine Verkehrsdaten aus den Jahresblättern der Lieferung
+      Verkehrsdaten_2010-2023: Fahrleistung im Straßenverkehr in Mio. Fz-km je Fahrzeugklasse
+      und Straßenkategorie, und Endenergieverbrauch der übrigen Verkehrsmittel (Schiene,
+      Binnenschiff, Luftverkehr) in MWh je Verkehrsmittel und Energieträger. Beide
+      sind je Gemeinde ausgewiesen und werden über den AGS der Kommune gefiltert;
+      Linienbus und Straßen-/Stadt-/U-Bahn erst ab 2022. Das sind die BISKO-Defaultdaten,
+      die eine Kommune nutzt, solange sie keine eigenen Daten liefert. Aufbereitet
+      mit modules/bisko/transport/process_transport.py. In Schwerins Kopie (schwerin/ifeu_*)
+      ist 2024 der unveränderte Wert von 2023, weil ifeu nur bis 2023 geliefert hat;
+      jede solche Zelle sagt es im Kommentar. Erzeugt von scripts/create_ifeu_carryforward_2024.py.;
+      Licensing: An Kausal geliefert; nicht öffentlich; Geographic Coverage: Deutschland
+      (gemeindefein); Update Frequency: Jährlich; Date Last Updated: 2026-12-15; Updated
+      by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - district
+  - ags
+  - municipality
+  - vehicle_type
+  - road_type
+  updated_at: '1797331503'
+  units:
+    mileage: Mvkm/a
