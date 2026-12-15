@@ -3,3 +3,4 @@
 /passenger_kilometers.parquet
 /vehicle_energy.parquet
 /energieverbrauch_strassenverkehr.parquet
+/energieverbrauch_uebriger_verkehr.parquet
