@@ -1,6 +1,6 @@
 outs:
-- md5: 05fead718f1343562cf359c60dac6d18
-  size: 17097
+- md5: 34baa3a07a09f39b1f0fef645c1c8a10
+  size: 17165
   hash: md5
   path: final_energy.parquet
 meta:
@@ -8,18 +8,18 @@ meta:
     de: Final energy
   identifier: schwerin/final_energy
   metrics:
-  - id: Value
-    column_id: Value
-    quantity: energy
-    unit: MWh/a
-    label:
-      de: Value
   - id: quality
     column_id: quality
     quantity: fraction
     unit: ''
     label:
       de: quality
+  - id: Value
+    column_id: Value
+    quantity: energy
+    unit: MWh/a
+    label:
+      de: Value
   sources:
   - name: ksp-schwerin-eingabe
     authority: Landeshauptstadt Schwerin (Klimaschutzplaner export)
@@ -46,7 +46,7 @@ meta:
   - Year
   - sector
   - energy_carrier
-  updated_at: '1797330162'
+  updated_at: '1797333361'
   units:
     quality: dimensionless
     Value: MWh/a
