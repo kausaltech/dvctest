@@ -1,0 +1,54 @@
+outs:
+- md5: 336473fb21662cdef4e8528343e1144f
+  size: 16512
+  hash: md5
+  path: ifeu_energiefaktoren_verkehr.parquet
+meta:
+  name:
+    de: ifeu Energiefaktoren Verkehr
+  identifier: schwerin/ifeu_energiefaktoren_verkehr
+  metrics:
+  - id: per_person
+    column_id: per_person
+    quantity: energy_factor
+    unit: kWh/pkm
+    label:
+      de: Per person
+  - id: per_seat
+    column_id: per_seat
+    quantity: energy_factor
+    unit: kWh/km
+    label:
+      de: Per seat
+  - id: Value
+    column_id: Value
+    quantity: energy_factor
+    unit: kWh/vehicle_km
+    label:
+      de: Value
+  sources:
+  - name: ifeu Verbrauchsfaktoren Strasse 2025
+    authority: ifeu -- Institut für Energie- und Umweltforschung Heidelberg
+    url:
+    description: 'Blatt "Verbrauchsfaktoren Straße" derselben Lieferung: spezifischer
+      Endenergieverbrauch in kWh/Fz-km, je Fahrzeugklasse, Straßenkategorie (AB/AO/IO)
+      und Kraftstoff, 1990-2023. Zusammen mit den Energieanteilen (de/energieanteile_verkehr)
+      wandelt das die Fahrleistung in Endenergie um -- der Fahrleistungsweg des Prüfschritts
+      1.5. Die Spalten "Per person" und "Per seat" sind daraus und aus der Fahrzeugbelegung
+      abgeleitet und gehen nicht in die Bilanz ein. In Schwerins Kopie (schwerin/ifeu_*)
+      ist 2024 der unveränderte Wert von 2023, weil ifeu nur bis 2023 geliefert hat;
+      jede solche Zelle sagt es im Kommentar. Erzeugt von scripts/create_ifeu_carryforward_2024.py.;
+      Licensing: An Kausal geliefert; nicht öffentlich; Geographic Coverage: Deutschland;
+      Update Frequency: Jährlich; Date Last Updated: 2026-12-15; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - vehicle_type
+  - road_type
+  - energy_carrier
+  updated_at: '1797331520'
+  units:
+    per_person: kWh/pkm
+    per_seat: kWh/km
+    Value: kWh/vkm
