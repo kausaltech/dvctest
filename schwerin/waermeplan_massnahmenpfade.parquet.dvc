@@ -1,0 +1,83 @@
+outs:
+- md5: ca9af5c6c8c56b70defed47b43a3580f
+  size: 13653
+  hash: md5
+  path: waermeplan_massnahmenpfade.parquet
+meta:
+  name:
+    de: Waermeplan Massnahmenpfade
+  identifier: schwerin/waermeplan_massnahmenpfade
+  metrics:
+  - id: umstellung_kommunal
+    column_id: umstellung_kommunal
+    quantity: fraction
+    unit: ''
+    label:
+      de: umstellung_kommunal
+  - id: sanierung_kommunal
+    column_id: sanierung_kommunal
+    quantity: fraction
+    unit: ''
+    label:
+      de: sanierung_kommunal
+  - id: fernwaerme_ausbau
+    column_id: fernwaerme_ausbau
+    quantity: energy
+    unit: MWh/a
+    label:
+      de: fernwaerme_ausbau
+  - id: kesselnutzungsgrad
+    column_id: kesselnutzungsgrad
+    quantity: fraction
+    unit: ''
+    label:
+      de: kesselnutzungsgrad
+  - id: biomethan
+    column_id: biomethan
+    quantity: energy
+    unit: MWh/a
+    label:
+      de: biomethan
+  sources:
+  - name: Kausal Annahme Wärmeplan-Maßnahmen Schwerin
+    authority: Kausal Ltd -- Annahme dieses Modells, keine Angabe der Quelle
+    url:
+    description: 'Kennzeichnet Werte in schwerin_waermeplan_*.csv, die nicht aus dem
+      Wärmeplan oder der Maßnahmenliste der Stadt stammen, sondern hier gesetzt oder
+      aus deren Angaben abgeleitet sind: Kesselnutzungsgrad, Aufteilung der ersetzten
+      Wärme, Zuordnung der Maßnahmen zu Energieträgern und Sektoren. Die Herleitung
+      steht jeweils im Comment der Zelle.; Geographic Coverage: Schwerin; Date Last
+      Updated: 2026-12-15; Updated by: Kausal'
+    edition:
+    target: data_point
+  - name: schwerin-massnahmenpakete
+    authority: Landeshauptstadt Schwerin
+    url:
+    description: "The city's three action packages of the heat plan (I district heating
+      generation and network, II municipal buildings, III decentral renewables), each
+      with its CO2 reduction paths and measure numbers. Sent as text in the Kausal
+      working session on 15 Dec 2026 and saved verbatim.; Attachment: client/Schwerin_Massnahmenpakete_2026-12-15.txt;
+      Format: .txt; Licensing: Kommunale Angabe; nicht öffentlich; Geographic Coverage:
+      Schwerin; Date Last Updated: 2026-12-15; Updated by: Kausal"
+    edition:
+    target: data_point
+  - name: wpsn-endbericht
+    authority: Landeshauptstadt Schwerin; prepared by Elbing & Volgmann GmbH and
+      Theta Concepts GmbH
+    url:
+    description: 'Kommunaler Wärmeplan für die Landeshauptstadt Schwerin, final report
+      (158 pp., PDF dated 13 May 2026). Funded by the National Climate Initiative,
+      grant 67K28234. Added to client/ by Jouni on 2026-11-17; sender and licence
+      not yet recorded.; Attachment: client/WPSN_Endbericht.pdf; Format: .pdf; Geographic
+      Coverage: Schwerin; Update Frequency: every 5 years (§ 25 WPG)'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  updated_at: '1797341576'
+  units:
+    kesselnutzungsgrad: dimensionless
+    sanierung_kommunal: dimensionless
+    umstellung_kommunal: dimensionless
+    biomethan: MWh/a
+    fernwaerme_ausbau: MWh/a
