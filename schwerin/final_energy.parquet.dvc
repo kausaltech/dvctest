@@ -1,26 +1,52 @@
 outs:
-- md5: 02c0610e9b244ebc49b7322890601ab5
-  size: 11697
+- md5: 05fead718f1343562cf359c60dac6d18
+  size: 17097
   hash: md5
   path: final_energy.parquet
 meta:
   name:
-    de: Endenergie
-  identifier: endenergie
+    de: Final energy
+  identifier: schwerin/final_energy
   metrics:
-  - id: energy
+  - id: Value
     column_id: Value
     quantity: energy
     unit: MWh/a
     label:
-      de: Energy
+      de: Value
   - id: quality
     column_id: quality
     quantity: fraction
-    unit: dimensionless
+    unit: ''
     label:
-      de: Data quality
-  updated_at: '1773820982'
+      de: quality
+  sources:
+  - name: ksp-schwerin-eingabe
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner export)
+    url:
+    description: 'Migrated from kausal-paths/data/schwerin on 2026-11-13; provenance
+      (sender, date received, licence) not yet recorded.; Attachment: client/ksp-schwerin-eingabe.parquet;
+      Format: .parquet'
+    edition:
+    target: data_point
+  - name: ksp-schwerin-manual-export
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner, result tables)
+    url: https://www.klimaschutz-planer.de
+    description: "The KSP's result tables for 2020-2024 (energy and emissions by carrier
+      and sector per year, stationary and transport totals, municipal facilities,
+      Verkehrsleistung, statistics), copied by hand from the KSP web application into
+      a text file by Kausal on 14 Dec 2026. Not weather-corrected. The KSP holds data
+      for 2018-2024; 2018-2019 were not copied.; Attachment: client/Schwerin_KSP_ManualExport_2020-2024.txt;
+      Format: .txt; Licensing: Kommunale Angabe; nicht öffentlich; Geographic Coverage:
+      Schwerin; Update Frequency: Jährlich; Date Last Updated: 2026-12-14; Updated
+      by: Kausal"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - sector
+  - energy_carrier
+  updated_at: '1797330162'
   units:
-    Value: MWh/a
     quality: dimensionless
+    Value: MWh/a
