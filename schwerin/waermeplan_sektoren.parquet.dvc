@@ -1,0 +1,41 @@
+outs:
+- md5: 945f90aee2323d714c165d73281b597b
+  size: 7621
+  hash: md5
+  path: waermeplan_sektoren.parquet
+meta:
+  name:
+    de: Waermeplan Sektoren
+  identifier: schwerin/waermeplan_sektoren
+  metrics:
+  - id: ohne_kommunal
+    column_id: ohne_kommunal
+    quantity: fraction
+    unit: ''
+    label:
+      de: ohne_kommunal
+  - id: kommunal
+    column_id: kommunal
+    quantity: fraction
+    unit: ''
+    label:
+      de: kommunal
+  sources:
+  - name: Kausal Annahme Wärmeplan-Maßnahmen Schwerin
+    authority: Kausal Ltd -- Annahme dieses Modells, keine Angabe der Quelle
+    url:
+    description: 'Kennzeichnet Werte in schwerin_waermeplan_*.csv, die nicht aus dem
+      Wärmeplan oder der Maßnahmenliste der Stadt stammen, sondern hier gesetzt oder
+      aus deren Angaben abgeleitet sind: Kesselnutzungsgrad, Aufteilung der ersetzten
+      Wärme, Zuordnung der Maßnahmen zu Energieträgern und Sektoren. Die Herleitung
+      steht jeweils im Comment der Zelle.; Geographic Coverage: Schwerin; Date Last
+      Updated: 2026-12-15; Updated by: Kausal'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - sector
+  updated_at: '1797341603'
+  units:
+    kommunal: dimensionless
+    ohne_kommunal: dimensionless
