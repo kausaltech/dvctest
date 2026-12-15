@@ -1,0 +1,52 @@
+outs:
+- md5: fb37cac0079087bde58c8a1ad4ea9927
+  size: 10277
+  hash: md5
+  path: energieverbrauch_strassenverkehr.parquet
+meta:
+  name:
+    de: Energieverbrauch Strassenverkehr
+  identifier: schwerin/energieverbrauch_strassenverkehr
+  metrics:
+  - id: Value
+    column_id: Value
+    quantity: energy
+    unit: MWh/a
+    label:
+      de: Value
+  - id: quality
+    column_id: quality
+    quantity: fraction
+    unit: ''
+    label:
+      de: quality
+  sources:
+  - name: ksp-schwerin-eingabe
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner export)
+    url:
+    description: 'Migrated from kausal-paths/data/schwerin on 2026-11-13; provenance
+      (sender, date received, licence) not yet recorded.; Attachment: client/ksp-schwerin-eingabe.parquet;
+      Format: .parquet'
+    edition:
+    target: data_point
+  - name: ksp-schwerin-manual-export
+    authority: Landeshauptstadt Schwerin (Klimaschutzplaner, result tables)
+    url: https://www.klimaschutz-planer.de
+    description: "The KSP's result tables for 2020-2024 (energy and emissions by carrier
+      and sector per year, stationary and transport totals, municipal facilities,
+      Verkehrsleistung, statistics), copied by hand from the KSP web application into
+      a text file by Kausal on 14 Dec 2026. Not weather-corrected. The KSP holds data
+      for 2018-2024; 2018-2019 were not copied.; Attachment: client/Schwerin_KSP_ManualExport_2020-2024.txt;
+      Format: .txt; Licensing: Kommunale Angabe; nicht öffentlich; Geographic Coverage:
+      Schwerin; Update Frequency: Jährlich; Date Last Updated: 2026-12-14; Updated
+      by: Kausal"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - vehicle_type
+  - energy_carrier
+  updated_at: '1797330221'
+  units:
+    quality: dimensionless
+    Value: MWh/a
