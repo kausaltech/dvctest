@@ -1,5 +1,5 @@
 outs:
-- md5: 3ba43b01abc3b3bb7112314bdef74876
-  size: 49737
+- md5: 43b5a9e27158b2a9eaf3fea6ca9bc7df
+  size: 49391
   hash: md5
   path: placeholders_yearly.parquet
