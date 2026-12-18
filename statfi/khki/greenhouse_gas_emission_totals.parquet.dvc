@@ -1,6 +1,6 @@
 outs:
-- md5: 0584860f1aa6e972fc040cec1edfb16d
-  size: 8654
+- md5: 12ea1189ab645a6fdbaffb84d9cdf2f5
+  size: 15236
   hash: md5
   path: greenhouse_gas_emission_totals.parquet
 meta:
@@ -14,12 +14,30 @@ meta:
     unit: kt/a
     label:
       fi: emissions_incl_lulucf
+  - id: emissions_harvested_wood_products
+    column_id: emissions_harvested_wood_products
+    quantity: emissions
+    unit: kt/a
+    label:
+      fi: emissions_harvested_wood_products
+  - id: emissions_lulucf
+    column_id: emissions_lulucf
+    quantity: emissions
+    unit: kt/a
+    label:
+      fi: emissions_lulucf
   - id: emissions_excl_lulucf
     column_id: emissions_excl_lulucf
     quantity: emissions
     unit: kt/a
     label:
       fi: emissions_excl_lulucf
+  - id: emissions_forest_land
+    column_id: emissions_forest_land
+    quantity: emissions
+    unit: kt/a
+    label:
+      fi: emissions_forest_land
   sources:
   - name: 'Tilastokeskus: Kasvihuonekaasupäästöt Suomessa, 1990-2025 (taulukko 138v)'
     authority: Tilastokeskus
@@ -36,9 +54,27 @@ meta:
       Updated: 2026-12-10; Updated by: Tilastokeskus"
     edition:
     target: data_point
+  - name: 'Tilastokeskus: Kasvihuonekaasupäästöt Suomessa, maankäyttösektori, 1990-2025
+      (taulukko 138v)'
+    authority: Tilastokeskus
+    url: 
+      https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__khki/statfin_khki_pxt_138v.px/
+    description: "Emissions and removals of the land use sector (Päästöluokka 4),
+      forest land (4A) and harvested wood products (4G), all gases, kt CO2-eq (GWP
+      AR5), 1990-2025 (2025 preliminary, marked 2025*). Table updated 2026-12-10.
+      Downloaded with the PxWeb API (POST to https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/khki/138v.px,
+      CSV) by Kausal on 2026-12-18. Measured history of finland-syke's forest and
+      other land use nodes.; Attachment: public/tilastokeskus/statfin_khki_138v_maankaytto.csv;
+      Format: .csv; Licensing: CC BY 4.0; Geographic Coverage: Finland; Update Frequency:
+      Annual; Date Last Updated: 2026-12-10; Updated by: Tilastokeskus"
+    edition:
+    target: data_point
   index_columns:
   - Year
-  updated_at: '1797581702'
+  updated_at: '1797585532'
   units:
-    emissions_incl_lulucf: kt/a
+    emissions_lulucf: kt/a
+    emissions_harvested_wood_products: kt/a
     emissions_excl_lulucf: kt/a
+    emissions_incl_lulucf: kt/a
+    emissions_forest_land: kt/a
