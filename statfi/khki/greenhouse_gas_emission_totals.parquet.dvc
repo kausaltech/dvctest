@@ -1,0 +1,44 @@
+outs:
+- md5: 0584860f1aa6e972fc040cec1edfb16d
+  size: 8654
+  hash: md5
+  path: greenhouse_gas_emission_totals.parquet
+meta:
+  name:
+    fi: Greenhouse gas emission totals
+  identifier: statfi/khki/greenhouse_gas_emission_totals
+  metrics:
+  - id: emissions_incl_lulucf
+    column_id: emissions_incl_lulucf
+    quantity: emissions
+    unit: kt/a
+    label:
+      fi: emissions_incl_lulucf
+  - id: emissions_excl_lulucf
+    column_id: emissions_excl_lulucf
+    quantity: emissions
+    unit: kt/a
+    label:
+      fi: emissions_excl_lulucf
+  sources:
+  - name: 'Tilastokeskus: Kasvihuonekaasupäästöt Suomessa, 1990-2025 (taulukko 138v)'
+    authority: Tilastokeskus
+    url: 
+      https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__khki/statfin_khki_pxt_138v.px/
+    description: "Total greenhouse gas emissions of Finland excluding and including
+      the land use sector (Päästöluokka 0A and 0B, all gases, kt CO2-eq, GWP AR5),
+      1990-2025 (2025 preliminary, marked 2025*). Table updated 2026-12-10. Downloaded
+      with the PxWeb API (POST to https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/khki/138v.px,
+      CSV) by Kausal on 2026-12-18. The 1990 value (71 969 kt without land use) is
+      the base of the Climate Act's reduction targets in finland-syke.; Attachment:
+      public/tilastokeskus/statfin_khki_138v_kokonaispaastot.csv; Format: .csv; Licensing:
+      CC BY 4.0; Geographic Coverage: Finland; Update Frequency: Annual; Date Last
+      Updated: 2026-12-10; Updated by: Tilastokeskus"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  updated_at: '1797581702'
+  units:
+    emissions_incl_lulucf: kt/a
+    emissions_excl_lulucf: kt/a
