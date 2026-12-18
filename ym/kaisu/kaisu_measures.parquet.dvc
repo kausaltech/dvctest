@@ -1,0 +1,40 @@
+outs:
+- md5: 228877a5964edef02ba1a24e43a68b3f
+  size: 10873
+  hash: md5
+  path: kaisu_measures.parquet
+meta:
+  name:
+    fi: KAISU measures
+  identifier: ym/kaisu/kaisu_measures
+  metrics:
+  - id: emission_change
+    column_id: emission_change
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: emission_change
+  sources:
+  - name: Keskipitkän aikavälin ilmastosuunnitelma (YM 2025:33)
+    authority: Ympäristöministeriö
+    url: 
+      https://julkaisut.valtioneuvosto.fi/bitstreams/b01ae9d6-55d6-4602-b9bc-e453a746c344/download
+    description: 'Mid-term climate plan (KAISU) for the effort-sharing sector, given
+      to Parliament as VNS 9/2025 on 2025-12-04. Table 4: the government programme
+      measures that raise road transport emissions, 2023-2030, Mt CO2/a, as ranges;
+      Table 10: the measures of the KAISU programme of measures with their reductions
+      in 2030, by sector; Table 11: the WEM level and the level the programme reaches
+      in 2030, by effort-sharing subsector. The source of ym/kaisu/kaisu_measures
+      (scripts/extract_measures.py). Fetched by Kausal on 2026-12-18.; Attachment:
+      public/keskipitkan_aikavalin_ilmastosuunnitelma/YM_2025_33.pdf; Format: .pdf;
+      Licensing: Public; Geographic Coverage: Finland; Update Frequency: Every electoral
+      term; Date Last Updated: 2025-12-04; Updated by: YM'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - kaisu_measure
+  - keito_sector
+  updated_at: '1797606962'
+  units:
+    emission_change: Mt/a
