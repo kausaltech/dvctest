@@ -1,6 +1,6 @@
 outs:
-- md5: 8fdb6fc044432a5c8280631892dcab48
-  size: 23231
+- md5: 57431bba335f7e595f0c2e204070b7b0
+  size: 22849
   hash: md5
   path: kaisu3_scenario_emissions.parquet
 meta:
@@ -8,18 +8,18 @@ meta:
     fi: Kaisu3 scenario emissions
   identifier: vtt/kaisu3/kaisu3_scenario_emissions
   metrics:
-  - id: lammitys
-    column_id: lammitys
-    quantity: emissions
-    unit: Mt/a
-    label:
-      fi: lammitys
   - id: f_kaasut
     column_id: f_kaasut
     quantity: emissions
     unit: Mt/a
     label:
       fi: f_kaasut
+  - id: lammitys
+    column_id: lammitys
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: lammitys
   - id: liikenne
     column_id: liikenne
     quantity: emissions
@@ -38,12 +38,6 @@ meta:
     unit: Mt/a
     label:
       fi: kulutussahko
-  - id: ccs_ja_beccs
-    column_id: ccs_ja_beccs
-    quantity: emissions
-    unit: Mt/a
-    label:
-      fi: ccs_ja_beccs
   - id: muu_lulucf
     column_id: muu_lulucf
     quantity: emissions
@@ -56,6 +50,12 @@ meta:
     unit: Mt/a
     label:
       fi: maatalous
+  - id: ccs_ja_beccs
+    column_id: ccs_ja_beccs
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: ccs_ja_beccs
   - id: jatteiden_kasittely
     column_id: jatteiden_kasittely
     quantity: emissions
@@ -101,15 +101,15 @@ meta:
   - Year
   - scenario
   - kaisu3_sector
-  updated_at: '1797589224'
+  updated_at: '1797590260'
   units:
-    muu_lulucf: Mt/a
-    f_kaasut: Mt/a
-    lammitys: Mt/a
-    metsamaa_ja_puutuotteet: Mt/a
-    teollisuus: Mt/a
-    jatteiden_kasittely: Mt/a
-    maatalous: Mt/a
     kulutussahko: Mt/a
-    liikenne: Mt/a
+    lammitys: Mt/a
+    muu_lulucf: Mt/a
+    teollisuus: Mt/a
+    maatalous: Mt/a
+    f_kaasut: Mt/a
     ccs_ja_beccs: Mt/a
+    liikenne: Mt/a
+    jatteiden_kasittely: Mt/a
+    metsamaa_ja_puutuotteet: Mt/a
