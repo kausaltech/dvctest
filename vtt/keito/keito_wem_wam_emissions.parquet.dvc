@@ -1,0 +1,38 @@
+outs:
+- md5: 156655c2166fa3049c814b923675eab6
+  size: 9014
+  hash: md5
+  path: keito_wem_wam_emissions.parquet
+meta:
+  name:
+    fi: KEITO WEM WAM emissions
+  identifier: vtt/keito/keito_wem_wam_emissions
+  metrics:
+  - id: emissions
+    column_id: emissions
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: emissions
+  sources:
+  - name: Pitkän aikavälin ilmastosuunnitelma (TEM 2026:6)
+    authority: Työ- ja elinkeinoministeriö
+    url: 
+      https://julkaisut.valtioneuvosto.fi/bitstreams/24aac4c3-fe5a-433e-b8a9-6dd766301484/download
+    description: 'The long-term climate plan adopted by the Government on 2025-12-18
+      and annulled by KHO:2026:104; published as TEM 2026:6 on 2026-02-24. Tables
+      1-2: WEM and WAM by CRF category 2010-2055 and land use by land class 2023-2055.
+      Tables 3-10: the four KEITO long-term scenarios FIN, BIZ, ENV and PPL by sector
+      2005-2050 and land use 2023-2055. Read by scripts/extract_finland.py. Fetched
+      by Kausal on 2026-12-18.; Attachment: public/pitkan_aikavalin_ilmastosuunnitelma/TEM_2026_6.pdf;
+      Format: .pdf; Licensing: Public; Geographic Coverage: Finland; Update Frequency:
+      At least every ten years; Date Last Updated: 2026-02-24; Updated by: TEM'
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - keito_scenario
+  - kaisu3_sector
+  updated_at: '1797577193'
+  units:
+    emissions: Mt/a
