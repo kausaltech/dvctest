@@ -1,76 +1,115 @@
 outs:
-- md5: ec6c8b13e8741fc1d856021adce495bb
-  size: 17104
+- md5: 8fdb6fc044432a5c8280631892dcab48
+  size: 23231
   hash: md5
   path: kaisu3_scenario_emissions.parquet
 meta:
   name:
     fi: Kaisu3 scenario emissions
-  identifier: kaisu3_scenario_emissions
-  description:
-    fi: 'kulutussahko - Metric: Kulutussähkö - Kaisu3 sector: 1A1 Energiateollisuus
-      - Scenario: WEM - Puolet energiateollisuudesta ja muista sektoreista (1A1, 1A4,
-      1A5)<br/>lammitys - Metric: Lämmitys - Kaisu3 sector: 1A1 Energiateollisuus
-      - Scenario: WEM - Data alunperin Taulukko G-1. https://publications.vtt.fi/pdf/technology/2025/KEITO-keskipitkan_aikavalin_vaikutusarviot_VTT%20Technology_LUONNOS_010725.pdf<br/>teollisuus
-      - Metric: Teollisuus - Kaisu3 sector: 1A2 Teollisuus ja rakentaminen - Scenario:
-      WEM - Luokitusta justeerattu täällä https://docs.google.com/spreadsheets/d/1q9kAAu0Qo27e6hneQ1gB_043sq3ZWBgFcimcnun_vZA/edit#gid=0<br/>kulutussahko
-      - Metric: Kulutussähkö - Kaisu3 sector: 1A1 Energiateollisuus - Scenario: WAM
-      - Puolet energiateollisuudesta ja muista sektoreista (1A1, 1A4, 1A5)<br/>kulutussahko
-      - Metric: Kulutussähkö - Kaisu3 sector: 1A1 Energiateollisuus - Scenario: WAM-impakti
-      - WAM-impakti = WAM - WEM<br/>metsamaa_ja_puutuotteet - Metric: Metsämaa ja
-      puutuotteet - Kaisu3 sector: Metsämaa ja puutuotteet - Scenario: WEM - Kuva
-      4. Energia- ja ilmastostrategian luonnos 4.7.2025. Päästöt on mitattu millimetreinä
-      kuvasta, kun 100 Mt/a on 81 mm.'
+  identifier: vtt/kaisu3/kaisu3_scenario_emissions
   metrics:
-  - id: liikenne
-    quantity: emissions
-    label:
-      fi: Liikenne
   - id: lammitys
+    column_id: lammitys
     quantity: emissions
+    unit: Mt/a
     label:
-      fi: Lämmitys
-  - id: kulutussahko
-    quantity: emissions
-    label:
-      fi: Kulutussähkö
-  - id: maatalous
-    quantity: emissions
-    label:
-      fi: Maatalous
-  - id: ccs_ja_beccs
-    quantity: emissions
-    label:
-      fi: CCS ja BECCS
-  - id: metsamaa_ja_puutuotteet
-    quantity: emissions
-    label:
-      fi: Metsämaa ja puutuotteet
-  - id: teollisuus
-    quantity: emissions
-    label:
-      fi: Teollisuus
+      fi: lammitys
   - id: f_kaasut
+    column_id: f_kaasut
     quantity: emissions
+    unit: Mt/a
     label:
-      fi: F-kaasut
+      fi: f_kaasut
+  - id: liikenne
+    column_id: liikenne
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: liikenne
+  - id: metsamaa_ja_puutuotteet
+    column_id: metsamaa_ja_puutuotteet
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: metsamaa_ja_puutuotteet
+  - id: kulutussahko
+    column_id: kulutussahko
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: kulutussahko
+  - id: ccs_ja_beccs
+    column_id: ccs_ja_beccs
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: ccs_ja_beccs
   - id: muu_lulucf
+    column_id: muu_lulucf
     quantity: emissions
+    unit: Mt/a
     label:
-      fi: Muu LULUCF
+      fi: muu_lulucf
+  - id: maatalous
+    column_id: maatalous
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: maatalous
   - id: jatteiden_kasittely
+    column_id: jatteiden_kasittely
     quantity: emissions
+    unit: Mt/a
     label:
-      fi: Jätteiden käsittely
-  updated_at: '1755880205'
+      fi: jatteiden_kasittely
+  - id: teollisuus
+    column_id: teollisuus
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: teollisuus
+  sources:
+  - name: 'TEM: Energia- ja ilmastostrategian luonnos 4.7.2025'
+    authority: Työ- ja elinkeinoministeriö
+    url: 
+      https://valtioneuvosto.fi/-/1410877/energia-ja-ilmastostrategia-lausuntokierrokselle
+    description: "Draft of the national energy and climate strategy (VN/1046/2025),
+      sent for comments 2025-07-04. Figure 4 (Kuva 4, 'Toteutuneet päästöt ja poistumat
+      2010-2024 sekä arvio kehityksestä vuoteen 2040') is the source of the land use
+      and CCS columns of vtt/kaisu3/kaisu3_scenario_emissions, read off the chart
+      in millimetres in 2025. The ministry page links no PDF any more; this copy was
+      downloaded by Kausal on 2026-12-18 from a municipal meeting attachment, https://ekarjala.oncloudos.com/kokous/2025127-28-7527.PDF.;
+      Attachment: public/energia_ja_ilmastostrategia/energia_ja_ilmastostrategia_luonnos_20250704.pdf;
+      Format: .pdf; Geographic Coverage: Finland; Date Last Updated: 2025-07-04; Updated
+      by: Työ- ja elinkeinoministeriö"
+    edition:
+    target: data_point
+  - name: 'VTT: KEITO, keskipitkän aikavälin vaikutusarviot, luonnos 1.7.2025'
+    authority: VTT
+    url: 
+      https://publications.vtt.fi/pdf/technology/2025/KEITO-keskipitkan_aikavalin_vaikutusarviot_VTT%20Technology_LUONNOS_010725.pdf
+    description: "Draft of VTT's impact assessment for the medium-term climate plan
+      (KAISU), dated 2025-07-01. Table G-1 (PDF page with 'Taulukko G-1') gives emissions
+      by CRF category in the WEM and WAM scenarios, 2010-2055, Mt CO2-eq; the source
+      of vtt/kaisu3/kaisu3_scenario_emissions. Downloaded by Kausal on 2026-12-18.;
+      Attachment: public/vtt/KEITO-keskipitkan_aikavalin_vaikutusarviot_LUONNOS_010725.pdf;
+      Format: .pdf; Geographic Coverage: Finland; Date Last Updated: 2025-07-01; Updated
+      by: VTT"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - scenario
+  - kaisu3_sector
+  updated_at: '1797589224'
   units:
-    maatalous: Mt/a
-    jatteiden_kasittely: Mt/a
-    kulutussahko: Mt/a
-    teollisuus: Mt/a
-    lammitys: Mt/a
     muu_lulucf: Mt/a
     f_kaasut: Mt/a
+    lammitys: Mt/a
     metsamaa_ja_puutuotteet: Mt/a
+    teollisuus: Mt/a
+    jatteiden_kasittely: Mt/a
+    maatalous: Mt/a
+    kulutussahko: Mt/a
     liikenne: Mt/a
     ccs_ja_beccs: Mt/a
