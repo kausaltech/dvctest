@@ -1,0 +1,37 @@
+outs:
+- md5: b141b5324587979503e6866ad3ac5cd9
+  size: 9299
+  hash: md5
+  path: keito_wem_wam_sector_emissions.parquet
+meta:
+  name:
+    fi: KEITO WEM WAM sector emissions
+  identifier: vtt/keito/keito_wem_wam_sector_emissions
+  metrics:
+  - id: emissions
+    column_id: emissions
+    quantity: emissions
+    unit: Mt/a
+    label:
+      fi: emissions
+  sources:
+  - name: 'VTT Technology 442: KEITO - keskipitkän aikavälin vaikutusarviot'
+    authority: VTT; Luke; Syke
+    url: https://publications.vtt.fi/pdf/technology/2025/T442.pdf
+    description: "Final report of VTT's impact assessment for the mid-term climate
+      plan (Koljonen et al. 2025), the WEM and WAM scenarios that TEM 2026:6 cites
+      (footnote 7). Table 13: effort-sharing subsectors, the emissions trading sector
+      and technical sinks in WEM and WAM, 2005-2050, Mt CO2-eq, in the sector split
+      of the long-term scenarios; the source of vtt/keito/keito_wem_wam_sector_emissions
+      (scripts/extract_measures.py). Fetched by Kausal on 2026-12-18.; Attachment:
+      public/vtt/T442.pdf; Format: .pdf; Licensing: Public; Geographic Coverage: Finland;
+      Update Frequency: Once; Date Last Updated: 2025-10-02; Updated by: VTT"
+    edition:
+    target: data_point
+  index_columns:
+  - Year
+  - keito_scenario
+  - keito_sector
+  updated_at: '1797606948'
+  units:
+    emissions: Mt/a
