@@ -1,0 +1,15 @@
+outs:
+- md5: 16f04f4f84d6717f7f0750893ccf26ea
+  size: 3622
+  hash: md5
+  path: corporate_ghg_inventory.parquet
+meta:
+  name:
+    en: Corporate GHG Inventory
+  identifier: corporate_ghg_inventory
+  metrics:
+  - id: emissions
+    label:
+      en: Emissions
+  units:
+    emissions: t_co2e/a
