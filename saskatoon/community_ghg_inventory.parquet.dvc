@@ -1,0 +1,15 @@
+outs:
+- md5: 96354181c00d4c9b4b6deedfa60524ff
+  size: 4340
+  hash: md5
+  path: community_ghg_inventory.parquet
+meta:
+  name:
+    en: Community GHG Inventory
+  identifier: community_ghg_inventory
+  metrics:
+  - id: emissions
+    label:
+      en: Emissions
+  units:
+    emissions: t_co2e/a
