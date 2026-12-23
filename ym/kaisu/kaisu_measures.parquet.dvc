@@ -1,6 +1,6 @@
 outs:
-- md5: 228877a5964edef02ba1a24e43a68b3f
-  size: 10873
+- md5: aa8195049e649bb7911a07a6199e8176
+  size: 12603
   hash: md5
   path: kaisu_measures.parquet
 meta:
@@ -35,6 +35,6 @@ meta:
   - Year
   - kaisu_measure
   - keito_sector
-  updated_at: '1797606962'
+  updated_at: '1798036069'
   units:
     emission_change: Mt/a
