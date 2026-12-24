@@ -1,5 +1,5 @@
 outs:
-- md5: 156655c2166fa3049c814b923675eab6
+- md5: 7dfa2c465677ab8d8a47659849ef3e12
   size: 9014
   hash: md5
   path: keito_wem_wam_emissions.parquet
@@ -33,6 +33,6 @@ meta:
   - Year
   - keito_scenario
   - kaisu3_sector
-  updated_at: '1797577193'
+  updated_at: '1798092615'
   units:
     emissions: Mt/a
