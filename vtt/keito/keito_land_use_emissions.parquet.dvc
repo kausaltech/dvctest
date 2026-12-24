@@ -1,5 +1,5 @@
 outs:
-- md5: d32b646a4f890153a0d78071daa04f63
+- md5: 0db432060fd2c9ad81000878a7dfca5f
   size: 9436
   hash: md5
   path: keito_land_use_emissions.parquet
@@ -33,6 +33,6 @@ meta:
   - Year
   - keito_scenario
   - land_class
-  updated_at: '1797577206'
+  updated_at: '1798092627'
   units:
     emissions: Mt/a
