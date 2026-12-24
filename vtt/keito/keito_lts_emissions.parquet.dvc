@@ -1,6 +1,6 @@
 outs:
-- md5: 1f9aef1530f39011cf1468475f0ed4e6
-  size: 9642
+- md5: 49d771c499249607df766712dde92ba0
+  size: 11058
   hash: md5
   path: keito_lts_emissions.parquet
 meta:
@@ -33,6 +33,6 @@ meta:
   - Year
   - keito_scenario
   - keito_sector
-  updated_at: '1797577180'
+  updated_at: '1798092602'
   units:
     emissions: Mt/a
